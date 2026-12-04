@@ -9812,6 +9812,35 @@
     }
   },
   {
+    "RoleId": "749877fd-c267-4b82-94fd-cc50a0e4bff4",
+    "RoleName": "Organizational Data Source Reader",
+    "isPrivileged": false,
+    "AssignmentMode": "allowed",
+    "InheritsPermissionsFrom": [
+      "88d8e3e3-8f55-4a1e-953a-9b9898b8876b"
+    ],
+    "Categories": "collaboration,readOnly",
+    "RichDescription": "Assign the Organizational Data Source Reader role to users who need to do the following tasks:\n* Read organizational data source configurations and connection metadata for ingested HR data\n* Read organizational data quality reports for the ingested HR data\n* Monitor and infer data quality metrics such as completeness and coverage for ingested attributes\n* Identify data quality issues and motivate improvements\n* Download user data quality reports",
+    "RolePermissions": [
+      {
+        "AuthorizedResourceAction": "microsoft.microsoft365.organizationalData/allEntities/allProperties/read",
+        "Category": "Microsoft 365 Platform Operations",
+        "EAMTierLevelName": "ManagementPlane",
+        "EAMTierLevelTagValue": "1"
+      },
+      {
+        "AuthorizedResourceAction": "microsoft.office365.webPortal/allEntities/standard/read",
+        "Category": "Microsoft 365 Support Operations",
+        "EAMTierLevelName": "ManagementPlane",
+        "EAMTierLevelTagValue": "1"
+      }
+    ],
+    "Classification": {
+      "EAMTierLevelName": "ManagementPlane",
+      "EAMTierLevelTagValue": "1"
+    }
+  },
+  {
     "RoleId": "e48398e2-f4bb-4074-8f31-4586725e205b",
     "RoleName": "Organizational Messages Approver",
     "isPrivileged": false,
