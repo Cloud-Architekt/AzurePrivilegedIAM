@@ -1,15 +1,15 @@
 {
-  "generatedUtc": "2026-11-27T06:05:20.8760330Z",
+  "generatedUtc": "2026-12-04T06:45:55.6576960Z",
   "mode": "Standalone",
   "repoRoot": "AzurePrivilegedIAM",
   "fileCount": 19,
   "files": [
     {
       "path": "Classification/Classification_EntraIdDirectoryRoles.json",
-      "bytes": 625138,
-      "items": 149,
+      "bytes": 626584,
+      "items": 150,
       "param": false,
-      "sha256": "f4251cc67998164d5be3eff11d36f63a756aa3daf01d5b1f2d276daf3635b1af"
+      "sha256": "c877f84fb81d7028f46500659fe038cbac5b3a71ebb55d013b3ee578bf5d539b"
     },
     {
       "path": "Classification/Classification_EntraIdDirectoryRolesFromMsftDocs.json",
