@@ -737,6 +737,54 @@
   },
   {
     "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "5f1239d7-9be2-4dcb-ac48-74f076c9dd93",
+    "AppRoleDisplayName": "AutomationIntegrations.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "5ed0170d-8ae2-43f6-a16e-fbc0fd016d17",
+    "AppRoleDisplayName": "AutomationIntegrations.ReadWrite.All",
+    "Category": "Global Security and Compliance Management",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "8012c0bf-6eef-49e9-b0a1-1b81d5c9e4af",
+    "AppRoleDisplayName": "AutomationPlaybooks.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "87d89551-9fa8-4d45-a8b3-14fbea15e92b",
+    "AppRoleDisplayName": "AutomationPlaybooks.ReadExecutions.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "4aef8a20-4652-4d8d-8e04-7b24a298ad65",
+    "AppRoleDisplayName": "AutomationPlaybooks.ReadWrite.All",
+    "Category": "Global Security and Compliance Management",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "e5b6e2ad-52f5-4c7b-8adf-44cc872ef2e1",
+    "AppRoleDisplayName": "AutomationPlaybooks.ReadWriteExecutions.All",
+    "Category": "Global Security and Compliance Management",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "d80433ba-c09b-4b88-a6bf-1082396453c1",
     "AppRoleDisplayName": "AutomationRules.Read.All",
     "Category": "Security and Compliance",
@@ -1609,6 +1657,14 @@
   },
   {
     "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "1e10acef-60ab-47bf-bf88-7fd8d39f7faa",
+    "AppRoleDisplayName": "CopilotCostManagement-UserData.Read.All",
+    "Category": "Copilot",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "f033faa1-6d51-46ba-824a-ad86f514eed1",
     "AppRoleDisplayName": "CopilotCostManagement.Read.All",
     "Category": "Copilot",
@@ -2198,6 +2254,14 @@
     "Category": "Tenant Management",
     "EAMTierLevelName": "ControlPlane",
     "EAMTierLevelTagValue": "0"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "3d67268e-b577-45f4-8feb-347a5ca24a37",
+    "AppRoleDisplayName": "DynamicPermissions.Read.DetectionAndRemediation",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
   },
   {
     "AppId": "00000003-0000-0000-c000-000000000000",
@@ -3351,6 +3415,22 @@
     "AppRoleId": "00d1c504-8dc7-461b-8a0b-dc15c8f1bd5a",
     "AppRoleDisplayName": "LifecyclePolicies-AgentId.ReadWrite.All",
     "Category": "Agent Identity",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "b5847c52-61b1-4d49-af78-317c35c0312b",
+    "AppRoleDisplayName": "LifecyclePolicies-Guests.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "c1f593ee-95ab-4ff0-9112-476cc8105f6d",
+    "AppRoleDisplayName": "LifecyclePolicies-Guests.ReadWrite.All",
+    "Category": "External Identities",
     "EAMTierLevelName": "ControlPlane",
     "EAMTierLevelTagValue": "0"
   },
@@ -4990,6 +5070,14 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "6642843d-a7e1-4fb6-9d68-9f7e75455c2b",
     "AppRoleDisplayName": "ResourcePolicyEvaluation.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "00000003-0000-0000-c000-000000000000",
+    "AppRoleId": "80e08075-4d97-48e8-a02b-4364b3266255",
+    "AppRoleDisplayName": "ResourcePolicyEvaluationEvent.Read.All",
     "Category": "Tenant Configuration (Reader)",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
