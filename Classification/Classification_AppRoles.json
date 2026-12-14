@@ -112,6 +112,14 @@
     "EAMTierLevelTagValue": "0"
   },
   {
+    "AppId": "8ee8fdad-f234-4243-8f3b-15c294843740",
+    "AppRoleId": "7734e8e5-8dde-42fc-b5ae-6eafea078693",
+    "AppRoleDisplayName": "AdvancedHunting.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "fc780465-2017-40d4-a0c5-307022471b92",
     "AppRoleId": "93489bf5-0fbc-4f2d-b901-33f2fe08ff05",
     "AppRoleDisplayName": "AdvancedQuery.Read.All",
@@ -1800,6 +1808,14 @@
     "EAMTierLevelTagValue": "0"
   },
   {
+    "AppId": "8ee8fdad-f234-4243-8f3b-15c294843740",
+    "AppRoleId": "a7deff90-e2f5-4e4e-83a3-2c74e7002e28",
+    "AppRoleDisplayName": "CustomDetections.ReadWrite.All",
+    "Category": "Global Security and Compliance Management",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "7eb97e53-a7bc-4492-9113-1cd84a1ef8d8",
     "AppRoleDisplayName": "CustomObject.Read.All",
@@ -2600,10 +2616,34 @@
     "EAMTierLevelTagValue": "1"
   },
   {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "1ef94f6e-ade0-4b79-9f7f-a72563e3ad60",
+    "AppRoleDisplayName": "ExternalConnection.Read.All",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "6ed7b42a-d211-4a23-9d86-4ad9bb3cd8c9",
+    "AppRoleDisplayName": "ExternalConnection.Read.OwnedBy",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "34c37bc0-2b40-4d5e-85e1-2365cd256d79",
     "AppRoleDisplayName": "ExternalConnection.ReadWrite.All",
     "Category": "External Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "296c3066-18b3-4977-9e2b-9d2ca1fda62c",
+    "AppRoleDisplayName": "ExternalConnection.ReadWrite.All",
+    "Category": "Graph Connectors",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -2616,10 +2656,50 @@
     "EAMTierLevelTagValue": "1"
   },
   {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "f4601885-7fd6-4ade-9175-09e03e5bc85c",
+    "AppRoleDisplayName": "ExternalConnection.ReadWrite.OwnedBy",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "e5f41e81-b3e3-4345-8fc2-33254784c76b",
+    "AppRoleDisplayName": "ExternalConnectionSetting.Read.OwnedBy",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "a82b69a1-5441-4adf-b26d-0fe741adab90",
+    "AppRoleDisplayName": "ExternalConnectionSetting.ReadWrite.OwnedBy",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "7a7cffad-37d2-4f48-afa4-c6ab129adcc2",
     "AppRoleDisplayName": "ExternalItem.Read.All",
     "Category": "External Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "89e9f68a-2eb2-49a3-94fe-0fd4b162663b",
+    "AppRoleDisplayName": "ExternalItem.Read.All",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "2d39c17b-ba50-4d0b-9b85-6bc10574bcdb",
+    "AppRoleDisplayName": "ExternalItem.Read.OwnedBy",
+    "Category": "Graph Connectors",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -2632,10 +2712,26 @@
     "EAMTierLevelTagValue": "1"
   },
   {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "38c3d6ee-69ee-422f-b954-e17819665354",
+    "AppRoleDisplayName": "ExternalItem.ReadWrite.All",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "8116ae0f-55c2-452d-9944-d18420f5b2c8",
     "AppRoleDisplayName": "ExternalItem.ReadWrite.OwnedBy",
     "Category": "External Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "c01869db-7dda-4be3-a224-eea18a6e6beb",
+    "AppRoleDisplayName": "ExternalItem.ReadWrite.OwnedBy",
+    "Category": "Graph Connectors",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -2724,6 +2820,22 @@
     "AppRoleId": "2dcc6599-bd30-442b-8f11-90f88ad441dc",
     "AppRoleDisplayName": "FileStorageContainerTypeReg.Selected",
     "Category": "Microsoft SharePoint",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "c9a559d2-7aab-4f13-a6ed-e7e9c52aec87",
+    "AppRoleId": "5dadf886-6063-4169-a7a7-88a2a9f8f7cd",
+    "AppRoleDisplayName": "Forms.Read.All",
+    "Category": "Microsoft Forms",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "c9a559d2-7aab-4f13-a6ed-e7e9c52aec87",
+    "AppRoleId": "4e4d02ed-7e38-4f9d-aa08-12b14a713f5e",
+    "AppRoleDisplayName": "Forms.ReadWrite.All",
+    "Category": "Microsoft Forms",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -2955,10 +3067,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "52ced3dd-dbb6-41a0-9ce5-61a056be97b8",
     "AppRoleDisplayName": "IdentityNotifications.Read.All",
-    "Category": [
-      "Security and Compliance",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Security and Compliance",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -3073,6 +3182,22 @@
     "Category": "Default Member",
     "EAMTierLevelName": "UserAccess",
     "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "8ee8fdad-f234-4243-8f3b-15c294843740",
+    "AppRoleId": "a9790345-4595-42e4-971a-ccdc79f19b7c",
+    "AppRoleDisplayName": "Incident.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "8ee8fdad-f234-4243-8f3b-15c294843740",
+    "AppRoleId": "8d90f441-09cf-4fdc-ab45-e874fa3a28e8",
+    "AppRoleDisplayName": "Incident.ReadWrite.All",
+    "Category": "Global Security and Compliance Management",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
   },
   {
     "AppId": "00000003-0000-0000-c000-000000000000",
@@ -7583,6 +7708,14 @@
     "AppRoleId": "41269fc5-d04d-4bfd-bce7-43a51cea049a",
     "AppRoleDisplayName": "Vulnerability.Read.All",
     "Category": "Endpoint Detection and Response",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "AppRoleId": "875b7cce-8b8e-4f69-8744-0d0d285c25f3",
+    "AppRoleDisplayName": "WebhookData.Read.All",
+    "Category": "Graph Connectors",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },

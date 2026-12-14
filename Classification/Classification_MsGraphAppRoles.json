@@ -2563,10 +2563,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "AppRoleId": "52ced3dd-dbb6-41a0-9ce5-61a056be97b8",
     "AppRoleDisplayName": "IdentityNotifications.Read.All",
-    "Category": [
-      "Security and Compliance",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Security and Compliance",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },

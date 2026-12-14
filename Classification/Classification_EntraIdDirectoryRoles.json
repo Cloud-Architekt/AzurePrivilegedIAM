@@ -1095,6 +1095,12 @@
         "EAMTierLevelTagValue": "2"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/groups/appRoleAssignments/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -1199,15 +1205,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/subscribedSkus/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -3744,6 +3741,12 @@
         "EAMTierLevelTagValue": "2"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/groups/appRoleAssignments/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -3944,15 +3947,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/users/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -4439,6 +4433,12 @@
         "EAMTierLevelTagValue": "1"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/organization/standard/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -4453,15 +4453,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/users/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -6696,6 +6687,18 @@
         "EAMTierLevelTagValue": "1"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/tenantManagement/tenants/create",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -6716,24 +6719,6 @@
       {
         "AuthorizedResourceAction": "microsoft.peopleAdmin/organization/allProperties/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -7362,19 +7347,13 @@
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -7853,28 +7832,19 @@
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },
@@ -11339,10 +11309,7 @@
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },
@@ -12053,19 +12020,13 @@
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -12386,6 +12347,18 @@
         "EAMTierLevelTagValue": "2"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/policies/owners/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -12400,24 +12373,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/policies/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -14047,6 +14002,12 @@
         "EAMTierLevelTagValue": "2"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/groups/appRoleAssignments/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -14072,6 +14033,18 @@
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/groups/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
@@ -14277,33 +14250,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/users/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },

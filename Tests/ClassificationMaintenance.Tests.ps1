@@ -179,3 +179,45 @@ function Export-EntraOpsClassificationAzureRoles { param($IncludeCustomRoles, $C
         { Update-EntraOpsClassificationModels -RepoRoot $script:SourceRoot -Sequential:$Sequential -SkipClassificationExplorerUpdate -SkipEntraOpsRepoSync } | Should -Throw '*Scopes failed: Fixture nonterminating failure*'
     }
 }
+
+Describe 'API permission provider lists' {
+    BeforeAll {
+        $script:SortedIgnoreCase = {
+            param([string[]]$Values)
+            $copy = [string[]]$Values.Clone()
+            [Array]::Sort($copy, [StringComparer]::OrdinalIgnoreCase)
+            , $copy
+        }
+        $script:GetProviderList = {
+            param([string]$FileName)
+            $content = Get-Content -LiteralPath (Join-Path $script:PublicRoot $FileName) -Raw
+            @([regex]::Matches($content, '(?m)^\s*"(?<Id>[0-9a-f-]{36})",?\s*#\s*(?<Name>.+?)\s*$') | ForEach-Object {
+                [pscustomobject]@{ Id = $_.Groups['Id'].Value; Name = $_.Groups['Name'].Value }
+            })
+        }
+    }
+
+    It 'keeps the <FileName> provider list sorted alphabetically by display name' -ForEach @(
+        @{ FileName = 'Export-EntraOpsClassificationAppRoles.ps1' }
+        @{ FileName = 'Export-EntraOpsClassificationScopes.ps1' }
+    ) {
+        $names = @((& $script:GetProviderList $FileName).Name)
+        $names.Count | Should -BeGreaterThan 1
+        $names | Should -Be (& $script:SortedIgnoreCase $names)
+    }
+
+    It 'queries the same providers for application and delegated permissions' {
+        $appRoles = & $script:GetProviderList 'Export-EntraOpsClassificationAppRoles.ps1'
+        $scopes = & $script:GetProviderList 'Export-EntraOpsClassificationScopes.ps1'
+        ($scopes | ConvertTo-Json -Compress) | Should -Be ($appRoles | ConvertTo-Json -Compress)
+    }
+
+    It 'keeps the static display name map sorted and aligned with the provider list' {
+        $content = Get-Content -LiteralPath (Join-Path $script:PublicRoot 'Export-EntraOpsClassificationApiPermissions.ps1') -Raw
+        $map = @([regex]::Matches($content, '(?m)^\s*"(?<Id>[0-9a-f-]{36})"\s*=\s*"(?<Name>[^"]+)"') | ForEach-Object {
+            [pscustomobject]@{ Id = $_.Groups['Id'].Value; Name = $_.Groups['Name'].Value }
+        })
+        $map.Name | Should -Be (& $script:SortedIgnoreCase $map.Name)
+        ($map | ConvertTo-Json -Compress) | Should -Be ((& $script:GetProviderList 'Export-EntraOpsClassificationAppRoles.ps1') | ConvertTo-Json -Compress)
+    }
+}

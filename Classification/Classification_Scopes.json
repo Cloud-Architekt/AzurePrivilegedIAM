@@ -112,6 +112,14 @@
     "EAMTierLevelTagValue": "0"
   },
   {
+    "AppId": "8ee8fdad-f234-4243-8f3b-15c294843740",
+    "ScopeId": "15f11de4-5113-4268-a2d1-0bad43d781f9",
+    "ScopeDisplayName": "AdvancedHunting.Read",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "fc780465-2017-40d4-a0c5-307022471b92",
     "ScopeId": "1fb6e712-1bd9-4184-b1c0-5e71e759196b",
     "ScopeDisplayName": "AdvancedQuery.Read",
@@ -547,10 +555,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "af281d3a-030d-4122-886e-146fb30a0413",
     "ScopeDisplayName": "AppCertTrustConfiguration.Read.All",
-    "Category": [
-      "Application and Workload Identity",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Tenant Configuration (Reader)",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -1550,10 +1555,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "5942b2f6-5a7b-40af-aa37-4b6ea5447506",
     "ScopeDisplayName": "ConsentRequest.Read",
-    "Category": [
-      "Application and Workload Identity",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Application and Workload Identity",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -2001,6 +2003,14 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "c34088fb-0649-4714-af0b-bcbfec155897",
     "ScopeDisplayName": "CustomDetection.ReadWrite.All",
+    "Category": "Global Security and Compliance Management",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
+  },
+  {
+    "AppId": "8ee8fdad-f234-4243-8f3b-15c294843740",
+    "ScopeId": "ddbb8d0c-c86b-4ece-bcb7-0f031a9cf103",
+    "ScopeDisplayName": "CustomDetections.ReadWrite",
     "Category": "Global Security and Compliance Management",
     "EAMTierLevelName": "ControlPlane",
     "EAMTierLevelTagValue": "0"
@@ -3158,6 +3168,22 @@
     "EAMTierLevelTagValue": "1"
   },
   {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "feac6de7-1991-4608-8905-0bed2fd3f86f",
+    "ScopeDisplayName": "ExternalConnection.Read.All",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "039455a3-0a80-4713-841a-f87a5d43bee9",
+    "ScopeDisplayName": "ExternalConnection.Read.OwnedBy",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "bbbbd9b3-3566-4931-ac37-2b2180d9e334",
     "ScopeDisplayName": "ExternalConnection.ReadWrite.All",
@@ -3166,10 +3192,42 @@
     "EAMTierLevelTagValue": "1"
   },
   {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "d44774bd-e26c-43b1-996d-51bb90a9078e",
+    "ScopeDisplayName": "ExternalConnection.ReadWrite.All",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "4082ad95-c812-4f02-be92-780c4c4f1830",
     "ScopeDisplayName": "ExternalConnection.ReadWrite.OwnedBy",
     "Category": "External Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "238a47c3-0105-47ae-804f-44a011bcd9d7",
+    "ScopeDisplayName": "ExternalConnection.ReadWrite.OwnedBy",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "874ea7d3-6542-4c86-9dea-1a9165a302e8",
+    "ScopeDisplayName": "ExternalConnectionSetting.Read.OwnedBy",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "1d1ee9dd-444c-4646-a36a-db2a1feee3a1",
+    "ScopeDisplayName": "ExternalConnectionSetting.ReadWrite.OwnedBy",
+    "Category": "Graph Connectors",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -3190,6 +3248,22 @@
     "EAMTierLevelTagValue": "1"
   },
   {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "922f9392-b1b7-483c-a4be-0089be7704fb",
+    "ScopeDisplayName": "ExternalItem.Read.All",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "7dd8483d-ffd6-4c0c-a2be-88d3aea446d8",
+    "ScopeDisplayName": "ExternalItem.Read.OwnedBy",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "b02c54f8-eb48-4c50-a9f0-a149e5a2012f",
     "ScopeDisplayName": "ExternalItem.ReadWrite.All",
@@ -3198,10 +3272,26 @@
     "EAMTierLevelTagValue": "1"
   },
   {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "565c16dd-b86f-4528-9d73-af8687391f02",
+    "ScopeDisplayName": "ExternalItem.ReadWrite.All",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "4367b9d7-cee7-4995-853c-a0bdfe95c1f9",
     "ScopeDisplayName": "ExternalItem.ReadWrite.OwnedBy",
     "Category": "External Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "13d477ed-f4cf-4cc0-9678-80517234742e",
+    "ScopeDisplayName": "ExternalItem.ReadWrite.OwnedBy",
+    "Category": "Graph Connectors",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -3372,6 +3462,22 @@
     "Category": "Microsoft SharePoint",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "c9a559d2-7aab-4f13-a6ed-e7e9c52aec87",
+    "ScopeId": "06b7d4cf-7757-4402-b310-dfc29621dc81",
+    "ScopeDisplayName": "Forms.Read",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "c9a559d2-7aab-4f13-a6ed-e7e9c52aec87",
+    "ScopeId": "2b46f208-3e71-4016-b165-71b4918b527b",
+    "ScopeDisplayName": "Forms.ReadWrite",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
   },
   {
     "AppId": "00000009-0000-0000-c000-000000000000",
@@ -3729,10 +3835,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "59cd3e28-aa9c-4f72-a734-1b592eb06853",
     "ScopeDisplayName": "IdentityNotifications.Read.All",
-    "Category": [
-      "Security and Compliance",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Security and Compliance",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -3855,6 +3958,22 @@
     "Category": "Exchange Online",
     "EAMTierLevelName": "UserAccess",
     "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "8ee8fdad-f234-4243-8f3b-15c294843740",
+    "ScopeId": "12c153a4-4204-4224-aa3c-4626e2f47c2b",
+    "ScopeDisplayName": "Incident.Read",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "8ee8fdad-f234-4243-8f3b-15c294843740",
+    "ScopeId": "2af415cc-88cf-4146-a0c8-444c3a80d5db",
+    "ScopeDisplayName": "Incident.ReadWrite",
+    "Category": "Global Security and Compliance Management",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
   },
   {
     "AppId": "00000003-0000-0000-c000-000000000000",
@@ -4900,10 +5019,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "dc34164e-6c4a-41a0-be89-3ae2fbad7cd3",
     "ScopeDisplayName": "ManagedTenants.Read.All",
-    "Category": [
-      "Multi Tenant Management",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Multi Tenant Management",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -4916,6 +5032,302 @@
     "EAMTierLevelTagValue": "0"
   },
   {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "6cf9faf6-39e1-452d-830c-f20e2d64dc6e",
+    "ScopeDisplayName": "MCP.AccessReview.Read.All",
+    "Category": "Entitlement Management",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "52402f2e-e689-42f1-b3e0-50901eb109c6",
+    "ScopeDisplayName": "MCP.AdministrativeUnit.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "a2ddddeb-88ad-44c0-a32d-becde828221d",
+    "ScopeDisplayName": "MCP.Application.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "f3eb9c27-bccf-4252-a3d7-bd6d5124670a",
+    "ScopeDisplayName": "MCP.AuditLog.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "12c8877d-b3b7-401f-9e5e-97f52074da34",
+    "ScopeDisplayName": "MCP.AuthenticationContext.Read.All",
+    "Category": "Conditional Access",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "da441c66-9041-4edc-ba1c-972d80881f2f",
+    "ScopeDisplayName": "MCP.DelegatedPermissionGrant.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "058ae1da-f939-4eba-b3fc-2ff8296a449d",
+    "ScopeDisplayName": "MCP.Device.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "a955768d-4f23-42ff-9deb-452934db97af",
+    "ScopeDisplayName": "MCP.DirectoryRecommendations.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "02b51d3f-84d2-448d-972b-29c812fd0b67",
+    "ScopeDisplayName": "MCP.Domain.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "446af22b-91ac-4208-9782-057f76096fa8",
+    "ScopeDisplayName": "MCP.EntitlementManagement.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "2da41cec-1bc3-429b-95de-acf2c0cff5e4",
+    "ScopeDisplayName": "MCP.EntitlementMgmt-SubjectAccess.ReadWrite",
+    "Category": "Entitlement Management",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "0866fc4e-bd7a-456d-b8be-cc1e5d17e468",
+    "ScopeDisplayName": "MCP.Group.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "234b4023-31c0-414a-94a8-e7d1637620b7",
+    "ScopeDisplayName": "MCP.GroupMember.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "267fc731-f565-4032-a6a2-494ccd62e276",
+    "ScopeDisplayName": "MCP.GroupSettings.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "5fd2c00a-811a-470e-8ef1-c83100548695",
+    "ScopeDisplayName": "MCP.HealthMonitoringAlert.Read.All",
+    "Category": "Health Monitoring",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "c8b806a9-247e-4442-a3cf-62f023ec8e17",
+    "ScopeDisplayName": "MCP.IdentityRiskEvent.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "594012af-854c-4515-b0bd-200de54adc59",
+    "ScopeDisplayName": "MCP.IdentityRiskyServicePrincipal.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "094612a9-3be6-46cf-b11b-ad0f99df6952",
+    "ScopeDisplayName": "MCP.IdentityRiskyUser.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "c3bd8ba2-6331-43b9-8339-03a07002c7a8",
+    "ScopeDisplayName": "MCP.LicenseAssignment.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "f3594342-fda4-4acd-9ad5-dac9adf4245a",
+    "ScopeDisplayName": "MCP.LifecycleWorkflows-CustomExt.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "bc63163a-6558-4f7e-8f15-bdaf34ae5b8e",
+    "ScopeDisplayName": "MCP.LifecycleWorkflows-Reports.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "3d28ea86-1dff-4dbf-a10c-ee00f1ad798a",
+    "ScopeDisplayName": "MCP.LifecycleWorkflows-Workflow.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "0d33f8a7-782e-416c-8b84-26463f9c70f4",
+    "ScopeDisplayName": "MCP.LifecycleWorkflows-Workflow.ReadBasic.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "666b7493-b4e0-4114-b372-7504de8418ab",
+    "ScopeDisplayName": "MCP.LifecycleWorkflows.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "6a9d2b32-5765-4bfa-ae4d-cc6271758ccb",
+    "ScopeDisplayName": "MCP.NetworkAccess-Reports.Read.All",
+    "Category": "Global Secure Access Management",
+    "EAMTierLevelName": "ControlPlane",
+    "EAMTierLevelTagValue": "0"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "ebaf8853-0de9-4327-8dca-be8a11285fa0",
+    "ScopeDisplayName": "MCP.NetworkAccess.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "b2bedc2c-0796-4745-bce7-9e84b85694ae",
+    "ScopeDisplayName": "MCP.Organization.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "3b7b894c-4554-4f94-b65b-280fae46b19d",
+    "ScopeDisplayName": "MCP.OrgContact.Read.All",
+    "Category": "Microsoft 365 Platform Management",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "d7c1f6c5-19ae-4ab1-8e2f-3f0acd924892",
+    "ScopeDisplayName": "MCP.Policy.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "967a9c53-1338-41f2-86c3-2cdd5bae005c",
+    "ScopeDisplayName": "MCP.Policy.Read.ConditionalAccess",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "ccfde2a1-2548-43c5-9686-9f97e4a88c84",
+    "ScopeDisplayName": "MCP.ProvisioningLog.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "949b897c-4e71-48b5-b78d-b4ae0f2a019c",
+    "ScopeDisplayName": "MCP.Reports.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "afff8f89-cb64-406b-9317-0eb56dba9b1d",
+    "ScopeDisplayName": "MCP.RoleAssignmentSchedule.Read.Directory",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "710f8d43-9edf-4c61-9800-1cc0d855d972",
+    "ScopeDisplayName": "MCP.RoleEligibilitySchedule.Read.Directory",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "14a3f9d4-ddd0-405b-ae0b-865e6734a5e0",
+    "ScopeDisplayName": "MCP.RoleManagement.Read.Directory",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "2f9c5e61-b3af-44dd-bce0-dc6a798febd8",
+    "ScopeDisplayName": "MCP.SecurityAlert.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "effa0e6b-a03e-4fc6-b169-2b0f547cded7",
+    "ScopeDisplayName": "MCP.SecurityIncident.Read.All",
+    "Category": "Security and Compliance",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "e0cdafaf-ffab-413a-9fe4-c85afbe0fa56",
     "ScopeDisplayName": "MCP.Server.Access",
@@ -4924,9 +5336,57 @@
     "EAMTierLevelTagValue": "2"
   },
   {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "a3b7c9d1-e2f4-5678-9abc-def012345678",
+    "ScopeDisplayName": "MCP.ServiceHealth.Read.All",
+    "Category": "Support and Service Health",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "b4c8d2e3-f5a6-6789-0bcd-ef1234567890",
+    "ScopeDisplayName": "MCP.ServiceMessage.Read.All",
+    "Category": "Support and Service Health",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "f2a386b4-64df-48c5-9005-d2b4b8f4639f",
+    "ScopeDisplayName": "MCP.Synchronization.Read.All",
+    "Category": "Tenant Configuration (Reader)",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
+  },
+  {
     "AppId": "00000007-0000-0000-c000-000000000000",
     "ScopeId": "a4c5bee6-25ff-4bb5-b926-b7eb8062ae7a",
     "ScopeDisplayName": "mcp.tools",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "98caa7ee-5b52-4b41-829f-c090dc6087f1",
+    "ScopeDisplayName": "MCP.User.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "e8c77dc2-69b3-43f4-bc51-3213c9d915b4",
+    "ScopeId": "8ee370d3-efe6-4532-a181-96969c32aa4c",
+    "ScopeDisplayName": "MCP.UserAuthenticationMethod.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "4f1e0c5f-7d24-4c8e-9a7b-3c2d1e0f5a61",
+    "ScopeDisplayName": "McpTools.Execute",
     "Category": "Default Member",
     "EAMTierLevelName": "UserAccess",
     "EAMTierLevelTagValue": "2"
@@ -6906,6 +7366,22 @@
     "Category": "Microsoft Teams",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
+  },
+  {
+    "AppId": "c9a559d2-7aab-4f13-a6ed-e7e9c52aec87",
+    "ScopeId": "67959cf5-ad1e-4b18-b9df-58fad1e7eb40",
+    "ScopeDisplayName": "Responses.Read.All",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "c9a559d2-7aab-4f13-a6ed-e7e9c52aec87",
+    "ScopeId": "17a73123-533c-4f69-a37c-be22ec00e5fe",
+    "ScopeDisplayName": "Responses.ReadWrite",
+    "Category": "Default Member",
+    "EAMTierLevelName": "UserAccess",
+    "EAMTierLevelTagValue": "2"
   },
   {
     "AppId": "00000009-0000-0000-c000-000000000000",
@@ -10586,6 +11062,14 @@
     "Category": "Default Member",
     "EAMTierLevelName": "UserAccess",
     "EAMTierLevelTagValue": "2"
+  },
+  {
+    "AppId": "56c1da01-2129-48f7-9355-af6d59d42766",
+    "ScopeId": "a3028c9a-803b-47f3-be20-0f9a6c25a813",
+    "ScopeDisplayName": "WebhookData.Read.All",
+    "Category": "Graph Connectors",
+    "EAMTierLevelName": "ManagementPlane",
+    "EAMTierLevelTagValue": "1"
   },
   {
     "AppId": "00000003-0000-0000-c000-000000000000",
