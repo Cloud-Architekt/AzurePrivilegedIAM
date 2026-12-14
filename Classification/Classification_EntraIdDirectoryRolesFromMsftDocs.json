@@ -887,7 +887,7 @@
     "isPrivileged": true,
     "AssignmentMode": null,
     "InheritsPermissionsFrom": null,
-    "Categories": "Default member,Global Agent User Management,Guest user,Microsoft 365 Platform Operations,Microsoft 365 Support Operations,Support and Service Health,Tenant Configuration (Reader)",
+    "Categories": "Default member,Global Agent User Management,Microsoft 365 Platform Operations,Microsoft 365 Support Operations,Support and Service Health,Tenant Configuration (Reader)",
     "RichDescription": "[![Privileged label icon.](../media/permissions-reference/privileged-label.png)](../privileged-roles-permissions.md)\n\nThis is a [privileged role](../privileged-roles-permissions.md). Assign the AI Reader role to users who need to do the following tasks:\n\n- Read all aspects of Microsoft Copilot\n- Read AI-related enterprise services, extensibility, and copilot agents\n- Read information for directory objects including applications, users, groups, agent identities, agent identity blueprints, agent identity blueprint principals, and agent users\n- Read and configure Azure and Microsoft 365 service health dashboards",
     "RolePermissions": [
       {
@@ -1047,6 +1047,12 @@
         "EAMTierLevelTagValue": "2"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/groups/appRoleAssignments/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -1151,15 +1157,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/subscribedSkus/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -3323,7 +3320,7 @@
     "isPrivileged": false,
     "AssignmentMode": null,
     "InheritsPermissionsFrom": null,
-    "Categories": "Default member,Guest user,Tenant Configuration (Reader)",
+    "Categories": "Default member,Tenant Configuration (Reader)",
     "RichDescription": "Users in this role can read basic directory information. This role should be used for:\n\n* Granting a specific set of guest users read access instead of granting it to all guest users.\n* Granting a specific set of non-admin users access to Microsoft Entra admin center when \"Restrict access to Microsoft Entra admin center\" is set to \"Yes\".\n* Granting service principals access to directory where Directory.Read.All is not an option.",
     "RolePermissions": [
       {
@@ -3442,6 +3439,12 @@
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/directoryRoles/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
+        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
@@ -3647,15 +3650,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/users/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -4106,7 +4100,7 @@
     "isPrivileged": false,
     "AssignmentMode": null,
     "InheritsPermissionsFrom": null,
-    "Categories": "Default member,Dynamics 365,Guest user,Microsoft 365 Support Operations,Support and Service Health",
+    "Categories": "Default member,Dynamics 365,Microsoft 365 Support Operations,Support and Service Health",
     "RichDescription": "Assign the Dynamics 365 Business Central Administrator role to users who need to do the following tasks:\n\n- Access Dynamics 365 Business Central environments\n- Perform all administrative tasks on environments\n- Manage the lifecycle of customer's environments\n- Supervise the extensions installed on environments\n- Control upgrades of environments\n- Perform data exports of environments\n- Read and configure Azure and Microsoft 365 service health dashboards\n\nThis role does not provide any permissions for other Dynamics 365 products.",
     "RolePermissions": [
       {
@@ -4134,6 +4128,12 @@
         "EAMTierLevelTagValue": "1"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/organization/standard/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -4148,15 +4148,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/users/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/domains/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -4790,7 +4781,7 @@
     "isPrivileged": true,
     "AssignmentMode": null,
     "InheritsPermissionsFrom": null,
-    "Categories": "Agent Identity,Application and Workload Identity,Authentication,Backup and Recovery,Business Apps Management,Cloud Access Security Broker,Cloud Infrastructure Entitlement Management,Conditional Access,Cross Tenant Management,Cross Tenant Partner Management,Default member,Dynamics 365,Entitlement Management,Global Endpoint Bitlocker Recovery,Global Endpoint Local Admin,Global Endpoint Management,Global Secure Access Management,Global Security and Compliance Management,Global User Management,Group Management,Guest user,Hybrid Identity Synchronization,Identity Threat Detection and Response,License Management,Microsoft 365 Backup,Microsoft 365 Billing Management,Microsoft 365 Platform Operations,Microsoft 365 Support Operations,Microsoft Copilot,Microsoft Dragon,Microsoft Exchange Online,Microsoft Information Protection,Microsoft People,Microsoft SharePoint,Microsoft Viva,Multi Tenant Management,Private Secure Access,Privileged IAM,Security and Compliance,Support and Service Health,Teams,Tenant Configuration (Reader),Tenant Management,Tenant Policy Management,User Hardware Management,User Lifecycle and Provisioning Management,User Virtual Endpoint Management,Verified ID,Virtual Visits,Yammer",
+    "Categories": "Agent Identity,Application and Workload Identity,Authentication,Backup and Recovery,Business Apps Management,Cloud Access Security Broker,Cloud Infrastructure Entitlement Management,Conditional Access,Cross Tenant Management,Cross Tenant Partner Management,Default member,Dynamics 365,Entitlement Management,Global Endpoint Bitlocker Recovery,Global Endpoint Local Admin,Global Endpoint Management,Global Secure Access Management,Global Security and Compliance Management,Global User Management,Group Management,Hybrid Identity Synchronization,Identity Threat Detection and Response,License Management,Microsoft 365 Backup,Microsoft 365 Billing Management,Microsoft 365 Platform Operations,Microsoft 365 Support Operations,Microsoft Copilot,Microsoft Dragon,Microsoft Exchange Online,Microsoft Information Protection,Microsoft People,Microsoft SharePoint,Microsoft Viva,Multi Tenant Management,Private Secure Access,Privileged IAM,Security and Compliance,Support and Service Health,Teams,Tenant Configuration (Reader),Tenant Management,Tenant Policy Management,User Hardware Management,User Lifecycle and Provisioning Management,User Virtual Endpoint Management,Verified ID,Virtual Visits,Yammer",
     "RichDescription": "[![Privileged label icon.](../media/permissions-reference/privileged-label.png)](../privileged-roles-permissions.md)\n\nThis is a [privileged role](../privileged-roles-permissions.md). Users with this role have access to all administrative features in Microsoft Entra ID, as well as services that use Microsoft Entra identities like the Microsoft Defender portal, the Microsoft Purview portal, Exchange Online, SharePoint Online, and Skype for Business Online. Global Administrators can view Directory Activity logs. Furthermore, Global Administrators can [elevate their access](/azure/role-based-access-control/elevate-access-global-admin) to manage all Azure subscriptions and management groups. This allows Global Administrators to get full access to all Azure resources using the respective Microsoft Entra tenant. The person who signs up for the Microsoft Entra organization becomes a Global Administrator. There can be more than one Global Administrator at your company. Global Administrators can reset the password for any user and all other administrators. A Global Administrator cannot remove their own Global Administrator assignment. This is to prevent a situation where an organization has zero Global Administrators.\n\n> [!NOTE]\n> As a best practice, Microsoft recommends that you assign the Global Administrator role to fewer than five people in your organization. For more information, see [Best practices for Microsoft Entra roles](../best-practices.md).",
     "RolePermissions": [
       {
@@ -6270,6 +6261,18 @@
         "EAMTierLevelTagValue": "1"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/tenantManagement/tenants/create",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -6292,24 +6295,6 @@
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
       }
     ],
     "Classification": {
@@ -6323,7 +6308,7 @@
     "isPrivileged": true,
     "AssignmentMode": null,
     "InheritsPermissionsFrom": null,
-    "Categories": "Application and Workload Identity,Cloud Infrastructure Entitlement Management,Default member,Global Endpoint Bitlocker Recovery,Guest user,Microsoft 365 Backup,Microsoft 365 Billing Management,Microsoft 365 Platform Operations,Microsoft 365 Support Operations,Microsoft Dragon,Microsoft SharePoint,Microsoft Viva,Security and Compliance,Support and Service Health,Teams,Tenant Configuration (Reader),User Hardware Management,User Virtual Endpoint Management,Virtual Visits,Yammer",
+    "Categories": "Application and Workload Identity,Cloud Infrastructure Entitlement Management,Default member,Global Endpoint Bitlocker Recovery,Microsoft 365 Backup,Microsoft 365 Billing Management,Microsoft 365 Platform Operations,Microsoft 365 Support Operations,Microsoft Dragon,Microsoft SharePoint,Microsoft Viva,Security and Compliance,Support and Service Health,Teams,Tenant Configuration (Reader),User Hardware Management,User Virtual Endpoint Management,Virtual Visits,Yammer",
     "RichDescription": "[![Privileged label icon.](../media/permissions-reference/privileged-label.png)](../privileged-roles-permissions.md)\n\nThis is a [privileged role](../privileged-roles-permissions.md). Users in this role can read settings and administrative information across Microsoft 365 services but can't take management actions. Global Reader is the read-only counterpart to Global Administrator. Assign Global Reader instead of Global Administrator for planning, audits, or investigations. Use Global Reader in combination with other limited admin roles like Exchange Administrator to make it easier to get work done without the assigning the Global Administrator role. Global Reader works with Microsoft 365 admin center, Exchange admin center, SharePoint admin center, Teams admin center, Microsoft Defender portal, Microsoft Purview portal, Azure portal, and Device Management admin center.\n\nUsers with this role **cannot** do the following:\n\n- Cannot access the Purchase Services area in the Microsoft 365 admin center.\n\n> [!NOTE]\n> Global Reader role has the following limitations:\n>\n>- OneDrive admin center - OneDrive admin center does not support the Global Reader role\n>- [Microsoft Defender portal](/microsoft-365/security/defender/microsoft-365-defender-portal) - Global Reader can't do content search or see Secure Score.\n>- [Teams admin center](/microsoftteams/manage-teams-in-modern-portal) - Global Reader cannot read **Teams lifecycle**, **Analytics & reports**, **IP phone device management**, and **App catalog**. For more information, see [Use Microsoft Teams administrator roles to manage Teams](/microsoftteams/using-admin-roles).\n>- [Privileged Access Management](/purview/privileged-access-management) doesn't support the Global Reader role.\n>- [Azure Information Protection](/azure/information-protection/what-is-information-protection) - Global Reader is supported [for central reporting](/azure/information-protection/reports-aip) only, and when your Microsoft Entra organization isn't on the [unified labeling platform](/azure/information-protection/faqs#how-can-i-determine-if-my-tenant-is-on-the-unified-labeling-platform).\n> - [SharePoint](/sharepoint/get-started-new-admin-center) - Global Reader has read access to SharePoint Online PowerShell cmdlets and Read APIs.\n> - [Power Platform admin center](/power-platform/admin/admin-documentation) - Global Reader is not yet supported in the Power Platform admin center.\n> - Microsoft Purview doesn't support the Global Reader role.",
     "RolePermissions": [
       {
@@ -6910,19 +6895,13 @@
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -10664,7 +10643,7 @@
     "isPrivileged": true,
     "AssignmentMode": null,
     "InheritsPermissionsFrom": null,
-    "Categories": "Application and Workload Identity,Authentication,Conditional Access,Cross Tenant Partner Management,Default member,Global Endpoint Bitlocker Recovery,Global Secure Access Management,Global Security and Compliance Management,Global User Management,Guest user,Identity Threat Detection and Response,Microsoft 365 Support Operations,Multi Tenant Management,Security and Compliance,Support and Service Health,Tenant Configuration (Reader),Tenant Policy Management",
+    "Categories": "Application and Workload Identity,Authentication,Conditional Access,Cross Tenant Partner Management,Default member,Global Endpoint Bitlocker Recovery,Global Secure Access Management,Global Security and Compliance Management,Global User Management,Identity Threat Detection and Response,Microsoft 365 Support Operations,Multi Tenant Management,Security and Compliance,Support and Service Health,Tenant Configuration (Reader),Tenant Policy Management",
     "RichDescription": "[![Privileged label icon.](../media/permissions-reference/privileged-label.png)](../privileged-roles-permissions.md)\n\nThis is a [privileged role](../privileged-roles-permissions.md). Users with this role have permissions to manage security-related features in the Microsoft Defender portal, Microsoft Entra ID Protection, Microsoft Entra Authentication, Azure Information Protection, and Microsoft Purview portal. For more information about Office 365 permissions, see [Roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview compliance](/microsoft-365/security/office-365-security/scc-permissions).\n\n| In | Can do |\n| --- | --- |\n| [Microsoft Defender portal](/microsoft-365/security/defender/microsoft-365-defender-portal) | Monitor security-related policies across Microsoft 365 services<br>Manage security threats and alerts<br>View reports |\n| [Microsoft Entra ID Protection](~/id-protection/overview-identity-protection.md) | All permissions of the Security Reader role<br>Perform all ID Protection operations except for resetting passwords |\n| [Privileged Identity Management](~/id-governance/privileged-identity-management/pim-configure.md) | All permissions of the Security Reader role<br>**Cannot** manage Microsoft Entra role assignments or settings |\n| [Microsoft Purview portal](/purview/purview-portal) | Manage security policies<br>View, investigate, and respond to security threats<br>View reports |\n| Azure Advanced Threat Protection | Monitor and respond to suspicious security activity |\n| [Microsoft Defender for Endpoint](/microsoft-365/security/defender-endpoint/prepare-deployment) | Assign roles<br>Manage machine groups<br>Configure endpoint threat detection and automated remediation<br>View, investigate, and respond to alerts<br/>View machines/device inventory |\n| [Intune](/mem/intune/fundamentals/role-based-access-control) | Maps to the [Intune Endpoint Security Manager role](/mem/intune/fundamentals/role-based-access-control-reference) |\n| [Microsoft Defender for Cloud Apps](/defender-cloud-apps/manage-admins) | Add admins, add policies and settings, upload logs and perform governance actions |\n| [Microsoft 365 service health](/microsoft-365/enterprise/view-service-health) | View the health of Microsoft 365 services |\n| [Smart lockout](~/identity/authentication/howto-password-smart-lockout.md) | Define the threshold and duration for lockouts when failed sign-in events happen. |\n| [Password Protection](~/identity/authentication/concept-password-ban-bad.md) | Configure custom banned password list or on-premises password protection. |\n| [Cross-tenant synchronization](~/identity/multi-tenant-organizations/cross-tenant-synchronization-overview.md) | Configure cross-tenant access settings for users in another tenant. Security Administrators can't directly create and delete users, but can indirectly create and delete synchronized users from another tenant when both tenants are configured for cross-tenant synchronization, which is a privileged permission. |",
     "RolePermissions": [
       {
@@ -11167,19 +11146,13 @@
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       },
       {
         "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
+        "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }
@@ -11312,7 +11285,7 @@
     "isPrivileged": true,
     "AssignmentMode": null,
     "InheritsPermissionsFrom": null,
-    "Categories": "Default member,Global Endpoint Bitlocker Recovery,Guest user,Microsoft 365 Support Operations,Security and Compliance,Support and Service Health,Tenant Configuration (Reader)",
+    "Categories": "Default member,Global Endpoint Bitlocker Recovery,Microsoft 365 Support Operations,Security and Compliance,Support and Service Health,Tenant Configuration (Reader)",
     "RichDescription": "[![Privileged label icon.](../media/permissions-reference/privileged-label.png)](../privileged-roles-permissions.md)\n\nThis is a [privileged role](../privileged-roles-permissions.md). Users with this role have global read-only access on security-related feature, including all information in Microsoft Defender portal, Microsoft Entra ID Protection, Privileged Identity Management, and the ability to read Microsoft Entra sign-in reports and audit logs, and in Microsoft Purview portal. For more information about Office 365 permissions, see [Roles and role groups in Microsoft Defender for Office 365 and Microsoft Purview compliance](/microsoft-365/security/office-365-security/scc-permissions).\n\n| In | Can do |\n| --- | --- |\n| [Microsoft Defender portal](/microsoft-365/security/defender/microsoft-365-defender-portal) | View security-related policies across Microsoft 365 services<br>View security threats and alerts<br>View reports |\n| [Microsoft Entra ID Protection](~/id-protection/overview-identity-protection.md) | View all ID Protection reports and Overview |\n| [Privileged Identity Management](~/id-governance/privileged-identity-management/pim-configure.md) | Has read-only access to all information surfaced in Microsoft Entra Privileged Identity Management: Policies and reports for Microsoft Entra role assignments and security reviews.<br>**Cannot** sign up for Microsoft Entra Privileged Identity Management or make any changes to it. In the Privileged Identity Management portal or via PowerShell, someone in this role can activate additional roles (for example, Privileged Role Administrator), if the user is eligible for them. |\n| [Microsoft Purview portal](/purview/purview-portal) | View security policies<br>View and investigate security threats<br>View reports |\n| [Microsoft Defender for Endpoint](/microsoft-365/security/defender-endpoint/prepare-deployment) | View and investigate alerts<br/>When you turn on role-based access control in Microsoft Defender for Endpoint, users with read-only permissions such as the Security Reader role lose access until they're assigned a Microsoft Defender for Endpoint role. |\n| [Intune](/mem/intune/fundamentals/role-based-access-control) | Views user, device, enrollment, configuration, and application information. Cannot make changes to Intune. |\n| [Microsoft Defender for Cloud Apps](/defender-cloud-apps/manage-admins) | Has read permissions. |\n| [Microsoft 365 service health](/microsoft-365/enterprise/view-service-health) | View the health of Microsoft 365 services |",
     "RolePermissions": [
       {
@@ -11484,6 +11457,18 @@
         "EAMTierLevelTagValue": "2"
       },
       {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
+        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
+        "Category": "Default member",
+        "EAMTierLevelName": "UserAccess",
+        "EAMTierLevelTagValue": "2"
+      },
+      {
         "AuthorizedResourceAction": "microsoft.directory/policies/owners/read",
         "Category": "Default member",
         "EAMTierLevelName": "UserAccess",
@@ -11498,24 +11483,6 @@
       {
         "AuthorizedResourceAction": "microsoft.directory/policies/standard/read",
         "Category": "Default member",
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
-        "EAMTierLevelName": "UserAccess",
-        "EAMTierLevelTagValue": "2"
-      },
-      {
-        "AuthorizedResourceAction": "microsoft.directory/multiTenantOrganization/tenants/standard/read",
-        "Category": [
-          "Default member",
-          "Guest user"
-        ],
         "EAMTierLevelName": "UserAccess",
         "EAMTierLevelTagValue": "2"
       }

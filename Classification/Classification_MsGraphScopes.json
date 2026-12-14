@@ -443,10 +443,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "af281d3a-030d-4122-886e-146fb30a0413",
     "ScopeDisplayName": "AppCertTrustConfiguration.Read.All",
-    "Category": [
-      "Application and Workload Identity",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Tenant Configuration (Reader)",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -1262,10 +1259,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "5942b2f6-5a7b-40af-aa37-4b6ea5447506",
     "ScopeDisplayName": "ConsentRequest.Read",
-    "Category": [
-      "Application and Workload Identity",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Application and Workload Identity",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -2737,10 +2731,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "59cd3e28-aa9c-4f72-a734-1b592eb06853",
     "ScopeDisplayName": "IdentityNotifications.Read.All",
-    "Category": [
-      "Security and Compliance",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Security and Compliance",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },
@@ -3468,10 +3459,7 @@
     "AppId": "00000003-0000-0000-c000-000000000000",
     "ScopeId": "dc34164e-6c4a-41a0-be89-3ae2fbad7cd3",
     "ScopeDisplayName": "ManagedTenants.Read.All",
-    "Category": [
-      "Multi Tenant Management",
-      "Tenant Configuration (Reader)"
-    ],
+    "Category": "Multi Tenant Management",
     "EAMTierLevelName": "ManagementPlane",
     "EAMTierLevelTagValue": "1"
   },

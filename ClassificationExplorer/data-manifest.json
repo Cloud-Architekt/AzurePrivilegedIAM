@@ -1,22 +1,22 @@
 {
-  "generatedUtc": "2026-12-11T08:52:49.4249440Z",
+  "generatedUtc": "2026-12-14T09:02:43.8771280Z",
   "mode": "Standalone",
   "repoRoot": "AzurePrivilegedIAM",
   "fileCount": 19,
   "files": [
     {
       "path": "Classification/Classification_EntraIdDirectoryRoles.json",
-      "bytes": 625857,
+      "bytes": 625029,
       "items": 150,
       "param": false,
-      "sha256": "f3bd43f65d78b948c0fe9c14389057d723b1588ff8dafd8f928797f1148444d8"
+      "sha256": "338ab98a12a060a2f8879982b5e31ed2a013fa9415ac2a749630cf1548f1d85f"
     },
     {
       "path": "Classification/Classification_EntraIdDirectoryRolesFromMsftDocs.json",
-      "bytes": 643789,
+      "bytes": 643206,
       "items": 139,
       "param": false,
-      "sha256": "2ad32794a95ecebf46458e2773f2b7d00202fff13f5150d43f6de7647b90dcfd"
+      "sha256": "535a8a306aedd6fe11204821f8354dcdb1d06413f3b789bc70b4bb709228d39f"
     },
     {
       "path": "Classification/Classification_IdentityGovernance.json",
@@ -41,38 +41,38 @@
     },
     {
       "path": "Classification/Classification_ApiPermissions.json",
-      "bytes": 865955,
-      "items": 2286,
+      "bytes": 897841,
+      "items": 2365,
       "param": false,
-      "sha256": "30f5a1e82e7f839273c879dfdd7bc328efa04535e79f7a4c5fe777cc5bd8cf04"
+      "sha256": "e51025de37d7aa72f01367f438f6ab1aa978ecd050e22bd2b36ab8cdd83d8c0c"
     },
     {
       "path": "Classification/Classification_AppRoles.json",
-      "bytes": 278546,
-      "items": 954,
+      "bytes": 283424,
+      "items": 971,
       "param": false,
-      "sha256": "491e698fe2d44546e48f78937c6f7d8539bab94b597e8c7c10a981f02da2f3b0"
+      "sha256": "d1f757f4c213aac76ee2304fc5e14dff8a73d7d7e556a9b44e3afef09750a6de"
     },
     {
       "path": "Classification/Classification_Scopes.json",
-      "bytes": 377168,
-      "items": 1332,
+      "bytes": 394817,
+      "items": 1394,
       "param": false,
-      "sha256": "1c166157c0e29358266db836618d82a3708573ba844df14d98e53daacd400eaf"
+      "sha256": "60038a39405a77236dd7166f4bd9b6a48ae98ccd9d3baae8fb3d8ace191f7720"
     },
     {
       "path": "EntraOps_Classification/Classification_AadResources.json",
-      "bytes": 64256,
+      "bytes": 64051,
       "items": 3,
       "param": false,
-      "sha256": "df3d3f2ffe377ebf3978a019f862b7c6545b9730901bc2dcbf7675964160e185"
+      "sha256": "cafb35980823e7295bde4de67169374a0b1105df56a684c13d1549ef3a349ffe"
     },
     {
       "path": "EntraOps_Classification/Classification_AadResources.Param.json",
-      "bytes": 82201,
+      "bytes": 80959,
       "items": 3,
       "param": true,
-      "sha256": "ab828c8153263ddfc0bf03e814b6ea1e337d3d35e30c95a9112046127e1af8d5"
+      "sha256": "b9548dd017ea378976f24e2c545f3ce759e896d9955055b38e8438a8b5655142"
     },
     {
       "path": "EntraOps_Classification/Classification_IdentityGovernance.json",
@@ -83,10 +83,10 @@
     },
     {
       "path": "EntraOps_Classification/Classification_IdentityGovernance.Param.json",
-      "bytes": 4003,
+      "bytes": 3923,
       "items": 3,
       "param": true,
-      "sha256": "677bd4ab6b0b041998e7ea2980e688550402d83745c1d2b009d5a0eafbe2885b"
+      "sha256": "c365407470fe7b0f22f012148769d434194e0ff74e54bb375f7d1ebec4061fba"
     },
     {
       "path": "EntraOps_Classification/Classification_Azure.json",
@@ -111,10 +111,10 @@
     },
     {
       "path": "EntraOps_Classification/Classification_DeviceManagement.Param.json",
-      "bytes": 39752,
+      "bytes": 39590,
       "items": 3,
       "param": true,
-      "sha256": "e1f68d67971ccc6b3c14fc352465add079b4f8530a958c2bce5460789a74264e"
+      "sha256": "de8434a714ad2750eb88efcd3c4bb44a91df43bdd3a9d3401039e32d7041363a"
     },
     {
       "path": "EntraOps_Classification/Classification_Defender.json",
