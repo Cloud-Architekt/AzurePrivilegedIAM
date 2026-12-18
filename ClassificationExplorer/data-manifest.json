@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-14T09:02:43.8771280Z",
+  "generatedUtc": "2026-12-18T05:48:49.2122240Z",
   "mode": "Standalone",
   "repoRoot": "AzurePrivilegedIAM",
   "fileCount": 19,
@@ -27,10 +27,10 @@
     },
     {
       "path": "Classification/Classification_AzureResources.json",
-      "bytes": 3541734,
-      "items": 1000,
+      "bytes": 3561262,
+      "items": 1005,
       "param": false,
-      "sha256": "d3f7d3fc15e0a27ef48e2016b0e434960ece94442dc12e9ebafb056f2008ffe9"
+      "sha256": "6c425e793f7372fbf0162df542aa6a0b73eaf085952e6002ce9c7a4417522cee"
     },
     {
       "path": "Classification/Classification_DeviceManagementRoles.json",
